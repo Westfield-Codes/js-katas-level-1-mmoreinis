@@ -1,3 +1,10 @@
+/////////////////////////////////////////////////////////////
+/* DO NOT CODE ON THIS PAGE!  Copy and paste to script.js. 
+   Note that within each set of katas, much of the code repeats.
+   Comment out code you aren't using so it's easy to tell what
+  codo is active.*/
+/////////////////////////////////////////////////////////////
+
 /* Variable and Alert Katas */
 // These katas do not involve functions and are very basic. 
 // "String variable" and "integer variable" are created the same way. 
@@ -5,15 +12,15 @@
 /* COLOR KATAS */
 
 /* Var Alert */
-// make a string variable named color, set it equal to your favorite color.
-// alert the message" "My favorite color is " plus the variable name, outside the quotes.
+// make a variable named color, set it equal to your favorite color.
+// alert the message" "My favorite color is " plus the variable value (include the name outside the quotes).
 
 /* Var Alert Prompt */
 // make a string variable for color, but prompt the user for their favorite color.
-// alert color plus " is a nice color!" - note the space in the quotes.
+// display the value of color plus " is a nice color!" - note the space in the quotes.
 
 /* Var Alert Prompt Conditional */
-// make a string variable for color, prompt the user for their favorite
+// make a string variable for color, prompt the user for their favorite color.
 // if user enters "black" alert "Black is not really a color." 
 // otherwise alert color " is a nice color!"
 
@@ -38,27 +45,27 @@
 /* ICE CREAM CONE KATAS */
 
 /* Var Alert Prompt */
-// make a string variable for favorite ice cream flavor, prompt user for it
-// make an integer variable for number of scoops on the cone, prompt user for it
+// make a string variable for faveFlavor (favorite ice cream flavor), prompt user for it
+// make an integer variable for numScoops (number of scoops on the cone), prompt user for it
 // alert "You want " scoops "scoops of " flavor
 
 /* Var Alert Prompt Conditional */
-// make a string variable for favorite ice cream flavor, prompt user for it
-// make an integer variable for number of scoops on the cone, prompt user for it
-// if scoosp is creater than three, alert ("Max 3 scoops!")
-// otherwise alert "You want " scoops " scoops of " flavor
+// make a string variable for faveFlavor, prompt user for it
+// make an integer variable for numScoops, prompt user for it
+// if numScoops is creater than three, alert ("Max 3 scoops!")
+// otherwise alert "You want " numScoops " scoops of " flavor
 
 /* PET KATAS */
 
 /* Var Alert Prompt */
-// make a variable for a pet type, prompt user for it 
-// make a variable for a pet name, prompt user for it
+// make a variable for a petType, prompt user for it 
+// make a variable for a petName, prompt user for it
 // alert "You have a pet type named pet name 
 
 /* Var Alert Prompt Conditionals */
-// make a variable for pet type, prompt user for it 
-// make a variable for pet name, prompt user for it
-// alert "You have a pet type named pet name 
-// if pet is a dog, say "I like dogs, too!"
+// make a variable for petType, prompt user for it 
+// make a variable for petName, prompt user for it
+// alert "You have a petType named pet name 
+// if petType is a dog, say "I like dogs, too!"
 // if it is a cat, say "I'm allergic to cats"
 // If it is not a dog or a cat, say "what an interesting pet!"
